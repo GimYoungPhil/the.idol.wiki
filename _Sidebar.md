@@ -1,1 +1,1 @@
-https://github.com/GimYoungPhil/the.idol/wiki/_Sidebar/_edit#
+![My Unicorn](http://img.etoday.co.kr/pto_db/2015/08/20150825065703_700072_400_592.jpg)
