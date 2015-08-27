@@ -1,1 +1,1 @@
-https://github.com/GimYoungPhil/the.idol/wiki/_new?wiki%5Bname%5D=_Sidebar#
+https://github.com/GimYoungPhil/the.idol/wiki/_Sidebar/_edit#
